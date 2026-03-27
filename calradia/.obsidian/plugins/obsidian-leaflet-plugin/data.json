@@ -1,0 +1,445 @@
+{
+  "mapMarkers": [
+    {
+      "id": "sword-coast-map",
+      "locked": false,
+      "lastAccessed": 1774465575164,
+      "markers": [
+        {
+          "id": "ID_195b7879dafb",
+          "type": "default",
+          "loc": [
+            2697.78125,
+            5669.628908363085
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_e8a889b93ae9",
+          "type": "default",
+          "loc": [
+            2539.1640625,
+            5377.823903900249
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_ebe95b8af89a",
+          "type": "default",
+          "loc": [
+            1698.6806211685268,
+            4482.347628965443
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_e8da6ab98b7b",
+          "type": "default",
+          "loc": [
+            1585.8094643747395,
+            4021.7495231414687
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_890b39c86908",
+          "type": "default",
+          "loc": [
+            1761.1733956193198,
+            4198.966448427105
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_69080bc96aca",
+          "type": "default",
+          "loc": [
+            1755.2424727444363,
+            4853.209086069651
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_c978a8fa0999",
+          "type": "default",
+          "loc": [
+            1674.2578125,
+            5390.997839581305
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_c9180adaaa5a",
+          "type": "default",
+          "loc": [
+            1491.78125,
+            5579.837498647625
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_2a2b89a899a8",
+          "type": "default",
+          "loc": [
+            2203.78125,
+            5823.762847560316
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_1a99ea196849",
+          "type": "default",
+          "loc": [
+            2405.78125,
+            5631.742075083847
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_19cb38fa4a79",
+          "type": "default",
+          "loc": [
+            2532.390625,
+            6391.207045196365
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        },
+        {
+          "id": "ID_194afafbf8fa",
+          "type": "default",
+          "loc": [
+            2374.390625,
+            5877.1514355458185
+          ],
+          "layer": "%5B%5Bsword-coast.jpg%5D%5D",
+          "mutable": true,
+          "command": false,
+          "percent": null,
+          "description": null,
+          "minZoom": null,
+          "maxZoom": null,
+          "tooltip": "hover"
+        }
+      ],
+      "overlays": [],
+      "shapes": [
+        {
+          "type": "rectangle",
+          "color": "#3388FF",
+          "vertices": [
+            {
+              "lat": 2343.78125,
+              "lng": 7105.763713080169,
+              "id": "ID_19d9598a396b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 2343.78125,
+              "lng": 7105.763713080169,
+              "id": "ID_19d9598a396b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 2343.78125,
+              "lng": 7105.763713080169,
+              "id": "ID_19d9598a396b",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 2343.78125,
+              "lng": 7105.763713080169,
+              "id": "ID_19d9598a396b",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ]
+        },
+        {
+          "type": "polygon",
+          "color": "#3388FF",
+          "vertices": [
+            {
+              "lat": 2796.1640625,
+              "lng": 7732.871193065022,
+              "id": "ID_5acbcb080958",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 3042.1640625,
+              "lng": 6928.78420831981,
+              "id": "ID_296a3b28d82a",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 3510.1640625,
+              "lng": 7364.83137915179,
+              "id": "ID_1afaa93b0b88",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 3367.9453125,
+              "lng": 8220.103372146488,
+              "id": "ID_e8ea18cb5ad9",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 4263.78125,
+              "lng": 7751.777128637888,
+              "id": "ID_1a08fbeaaa79",
+              "targets": {
+                "vertexIds": []
+              }
+            },
+            {
+              "lat": 2849.78125,
+              "lng": 8785.88899707887,
+              "id": "ID_9bb93b6b8bea",
+              "targets": {
+                "vertexIds": []
+              }
+            }
+          ]
+        }
+      ],
+      "files": [
+        "Maps/Sword Coast Map.md"
+      ]
+    }
+  ],
+  "defaultMarker": {
+    "type": "default",
+    "iconName": "map-marker",
+    "color": "#dddddd",
+    "transform": {
+      "size": 6,
+      "x": 0,
+      "y": -2
+    }
+  },
+  "markerIcons": [
+    {
+      "type": "city",
+      "iconName": "crown",
+      "color": "#DAA520",
+      "transform": {
+        "size": 8,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    },
+    {
+      "type": "castle",
+      "iconName": "chess-rook",
+      "color": "#8B4513",
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    },
+    {
+      "type": "village",
+      "iconName": "home",
+      "color": "#228B22",
+      "transform": {
+        "size": 4,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    },
+    {
+      "type": "town",
+      "iconName": "building",
+      "color": "#4682B4",
+      "transform": {
+        "size": 6,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    },
+    {
+      "type": "building",
+      "iconName": "archway",
+      "color": "#708090",
+      "transform": {
+        "size": 4,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    },
+    {
+      "type": "dungeon",
+      "iconName": "dungeon",
+      "color": "#8B0000",
+      "transform": {
+        "size": 5,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    },
+    {
+      "type": "npc",
+      "iconName": "user",
+      "color": "#9932CC",
+      "transform": {
+        "size": 4,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    },
+    {
+      "type": "quest",
+      "iconName": "exclamation",
+      "color": "#FF4500",
+      "transform": {
+        "size": 5,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    },
+    {
+      "type": "poi",
+      "iconName": "map-pin",
+      "color": "#1E90FF",
+      "transform": {
+        "size": 4,
+        "x": 0,
+        "y": -2
+      },
+      "layer": true,
+      "isImage": false
+    }
+  ],
+  "color": "#dddddd",
+  "lat": 39.983334,
+  "long": -82.98333,
+  "notePreview": false,
+  "layerMarkers": true,
+  "previousVersion": "6.0.5",
+  "version": {
+    "major": 6,
+    "minor": 0,
+    "patch": 5
+  },
+  "warnedAboutMapMarker": false,
+  "copyOnClick": false,
+  "displayMarkerTooltips": "hover",
+  "displayOverlayTooltips": true,
+  "configDirectory": null,
+  "mapViewEnabled": true,
+  "mapViewParameters": {},
+  "enableDraw": true,
+  "defaultUnitType": "imperial",
+  "defaultTile": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultTileDark": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+  "defaultAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors &copy; <a href=\"https://carto.com/attributions\">CARTO</a>",
+  "defaultTileSubdomains": "a,b,c,d"
+}

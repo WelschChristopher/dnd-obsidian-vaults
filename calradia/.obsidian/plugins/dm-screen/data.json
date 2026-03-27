@@ -1,0 +1,13 @@
+{
+  "serverPort": 3000,
+  "autoStartServer": false,
+  "gridColor": "#ffffff",
+  "gridOpacity": 0.3,
+  "tvWidth": 1920,
+  "tvHeight": 1080,
+  "factionZoneOpacity": 0.2,
+  "showFactionZonesByDefault": true,
+  "encounterBattlemaps": {
+    "TestEncounter": "_assets/battlemaps/ap-comer-battlemap.jpeg"
+  }
+}

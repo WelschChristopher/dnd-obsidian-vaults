@@ -1,0 +1,107 @@
+/* Hide frontmatter properties in reading view */
+.metadata-container {
+    display: none !important;
+}
+
+/* Person Layout: statblock left, portrait + info right */
+
+.dm-person-layout .markdown-preview-sizer {
+  display: grid !important;
+  grid-template-columns: minmax(300px, 40%) 1fr;
+  grid-template-rows: auto 1fr;
+  max-width: 100% !important;
+  width: 100% !important;
+  gap: 0;
+  min-height: calc(100vh - 48px);
+}
+
+/* Title spans full width */
+.dm-person-layout .markdown-preview-sizer > div:first-child {
+  grid-column: 1 / -1;
+  padding: 12px 20px 0;
+}
+
+/* Statblock block: left column */
+.dm-person-layout .markdown-preview-sizer > div:has(.block-language-statblock) {
+  grid-column: 1;
+  grid-row: 2;
+  padding: 8px 16px;
+  overflow-y: auto;
+  max-height: calc(100vh - 100px);
+}
+
+/* The hr separator: hide it */
+.dm-person-layout .markdown-preview-sizer > div:has(hr) {
+  display: none;
+}
+
+/* Everything after the statblock (right column) */
+.dm-person-layout .markdown-preview-sizer > div:has(.block-language-statblock) ~ div:not(:has(hr)) {
+  grid-column: 2;
+  padding: 4px 20px;
+}
+
+/* Make the right column scrollable as a group */
+.dm-person-layout .markdown-preview-sizer {
+  overflow: hidden;
+}
+
+/* Right side content scrolls independently */
+.dm-person-layout .markdown-preview-sizer > div:has(.block-language-statblock) ~ div {
+  overflow-y: visible;
+}
+
+/* Remove max-width constraint */
+.dm-person-layout.markdown-preview-view {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+/* ─── Portrait styling ─── */
+
+.dm-person-layout .internal-embed img,
+.dm-person-layout .markdown-preview-sizer img {
+  max-width: 250px;
+  max-height: 300px;
+  border-radius: 8px;
+  border: 2px solid var(--background-modifier-border);
+  object-fit: cover;
+  float: right;
+  margin: 0 0 12px 16px;
+}
+
+/* ─── Details table compact ─── */
+
+.dm-person-layout table {
+  font-size: 0.88em;
+  width: auto;
+}
+
+.dm-person-layout table td,
+.dm-person-layout table th {
+  padding: 3px 10px;
+  border: none;
+}
+
+.dm-person-layout table tr {
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+/* ─── Headings in right column ─── */
+
+.dm-person-layout h2 {
+  font-size: 1.05em;
+  margin-top: 14px;
+  margin-bottom: 4px;
+}
+
+/* ─── Statblock fills width ─── */
+
+.dm-person-layout .block-language-statblock {
+  width: 100%;
+}
+
+.dm-person-layout .block-language-statblock > div {
+  width: 100% !important;
+  max-width: 100% !important;
+}
